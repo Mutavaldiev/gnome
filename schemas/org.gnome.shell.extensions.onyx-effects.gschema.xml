@@ -1,0 +1,20 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.onyx-effects" path="/org/gnome/shell/extensions/onyx-effects/">
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Enable Onyx Effects</summary>
+    </key>
+    <key name="effect" type="s">
+      <default>'fire'</default>
+      <summary>Window closing effect</summary>
+    </key>
+    <key name="duration" type="i">
+      <default>450</default>
+      <summary>Animation duration in milliseconds</summary>
+    </key>
+    <key name="animation-mode" type="s">
+      <default>'ease-out'</default>
+      <summary>Animation easing mode</summary>
+    </key>
+  </schema>
+</schemalist>
